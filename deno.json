@@ -1,0 +1,10 @@
+{
+    "tasks": {
+        "dev": "deno run -A --watch example/main.ts"
+    },
+    "fmt": {
+        "indentWidth": 2,
+        "singleQuote": true,
+        "semiColons": false
+    }
+}
